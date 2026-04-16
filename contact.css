@@ -83,4 +83,31 @@ h1{
 body {
     background-image:url("jox2.jpeg");
     background-size: cover;
+
+}
+@media (max-width: 600px) {
+    nav a {
+        display: block;
+        margin: 10px 0;
+    }
+
+    /* Header */
+    .header {
+        font-size: 28px;
+        padding: 25px;
+    }
+
+    /* Form */
+    form {
+        max-width: 100%;
+        padding: 1.25rem;
+        border-radius: 16px;
+    }
+
+  
+
+    /* Footer */
+    footer {
+        margin-top: 20px;
+    }
 }
